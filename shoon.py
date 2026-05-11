@@ -756,7 +756,7 @@ def query_handler(call):
         stock = get_stock("manus")
         if stock:
             kb = {"inline_keyboard": [
-                [{"text": "Manus - 8000 crd/ 10000ks", "callback_data": "buy_acc_manus_10000", "icon_custom_emoji_id": E_MANUS_PLAN_ID, "style": "success"}],
+                [{"text": "Manus - 8000 crd/ 7000ks", "callback_data": "buy_acc_manus_7000", "icon_custom_emoji_id": E_MANUS_PLAN_ID, "style": "success"}],
                 [{"text": "Back", "callback_data": "back_home", "icon_custom_emoji_id": E_BACK_ID, "style": "danger"}]
             ]}
             send_styled(cid, f"{E_MANUS} <b>Manus 7D - 8000 Credit:</b>", kb, mid)
