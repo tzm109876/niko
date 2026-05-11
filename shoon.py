@@ -668,7 +668,7 @@ def query_handler(call):
         kb = {"inline_keyboard": []}
         db = load_db(STOCK_FILE)
         text = f"{E_SPOTIFY} <b>Select a Spotify plan:</b>\n\n"
-        for prod, duration, price, title in [("spotify_2", 60, 9000, "2 Months Individual"), ("spotify_3", 90, 13500, "3 Months Individual")]:
+        for prod, duration, price, title in [("spotify_2", 60, 9000, "2 Months Individual"), ("spotify_3", 90, 10000, "3 Months Individual")]:
             stock = db.get(prod, [])
             if stock:
                 acc = stock[0]
