@@ -657,7 +657,7 @@ def query_handler(call):
     elif data == "prod_chatgpt":
         kb = {"inline_keyboard": [
             [{"text": "Go 3 Month | 16500 MMK", "callback_data": "buy_acc_chatgpt_Go_16500"}],
-            [{"text": "Plus Renew 1 Month | 35000 MMK", "callback_data": "buy_acc_chatgpt_renew_35000"}],
+            [{"text": "Plus Private 1 Month | 21000 MMK", "callback_data": "buy_acc_chatgpt_private_21000"}],
             [{"text": "BUSINESS 1 Month | 25000 MMK", "callback_data": "buy_acc_chatgpt_biz_25000"}],
             [{"text": "Back", "callback_data": "back_home", "icon_custom_emoji_id": E_BACK_ID, "style": "danger"}]
         ]}
@@ -668,7 +668,7 @@ def query_handler(call):
         kb = {"inline_keyboard": []}
         db = load_db(STOCK_FILE)
         text = f"{E_SPOTIFY} <b>Select a Spotify plan:</b>\n\n"
-        for prod, duration, price, title in [("spotify_2", 60, 9000, "2 Months Individual"), ("spotify_3", 90, 10000, "3 Months Individual")]:
+        for prod, duration, price, title in [("spotify_2", 60, 9000, "2 Months Individual"), ("spotify_3", 90, 7000, "3 Months Individual")]:
             stock = db.get(prod, [])
             if stock:
                 acc = stock[0]
